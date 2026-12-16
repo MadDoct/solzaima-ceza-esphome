@@ -63,10 +63,3 @@ externa nem de USB para funcionar.
 |---|---|---|
 | ![Placa montada](images/placa-montada.jpg) | ![Frente da placa](images/placa-frente.jpg) | ![Verso da placa](images/placa-verso.jpg) |
 
-## Por documentar
-
-Ainda falta registar aqui, a partir da placa real:
-
-- [ ] Confirmar o pinout da DB9 com multímetro (9 = 18 V, 5 = GND, 3 → D5, 2 → D6)
-- [ ] Esquema da placa personalizada (ligações do conversor DC-DC e proteções)
-- [ ] Ficheiros da PCB (KiCad/Gerber), se forem para publicar
