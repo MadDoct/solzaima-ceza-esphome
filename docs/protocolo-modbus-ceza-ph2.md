@@ -163,7 +163,7 @@ O varrimento integral de páginas em `MB03` (`0x0000..0xFF00`, passo `0x0100`) c
 
 ---
 
-## 8. Arquitetura ESPHome Final (`solzaima-salamandra-v5.yaml`)
+## 8. Arquitetura ESPHome Final (`solzaima-salamandra.yaml`)
 
 A configuração final em **API nativa** para **Wemos D1 Mini** integra:
 
