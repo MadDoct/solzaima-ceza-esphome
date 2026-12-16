@@ -19,7 +19,7 @@ e a correr **ESPHome**.
 | Pasta / ficheiro | Conteúdo |
 |---|---|
 | [`docs/protocolo-modbus-ceza-ph2.md`](docs/protocolo-modbus-ceza-ph2.md) | Compêndio do protocolo: funções Modbus suportadas, mapa completo de coils/registos, controlos, telemetria, modos de funcionamento, alarmes e regras de segurança |
-| [`esphome/solzaima-salamandra.yaml`](esphome/solzaima-salamandra.yaml) | Configuração ESPHome completa (ESP8266 / Wemos D1 Mini) |
+| [`esphome/solzaima-salamandra.yaml`](esphome/solzaima-salamandra.yaml) | Configuração ESPHome completa (ESP8266 / Wemos D1 Mini); versão inglesa em [`esphome/solzaima-salamandra.en.yaml`](esphome/solzaima-salamandra.en.yaml) |
 | [`esphome/secrets.example.yaml`](esphome/secrets.example.yaml) | Modelo dos segredos necessários (copiar para `secrets.yaml`, nunca publicar o real) |
 | [`hardware/README.md`](hardware/README.md) | Placa personalizada, pinout DB9, esquema e fotografias |
 
@@ -79,11 +79,6 @@ Detalhes, escalas e valores validados no
   conta e risco; a placa e a salamandra mantêm as suas proteções e alarmes
   próprios, que não devem ser contornados.
 
-## Por fazer
-
-- [ ] Confirmar o pinout da DB9 com multímetro (9 = 18 V, 5 = GND, 3 → D5, 2 → D6)
-- [ ] Confirmar a função do coil `1`
-- [ ] Mapear o registo do código de alarme ativo
 
 ## Licença
 

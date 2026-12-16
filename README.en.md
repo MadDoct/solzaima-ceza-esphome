@@ -19,7 +19,7 @@ Local integration of a **Solzaima / Red Pod First 8 kW** pellet stove
 | Folder / file | Contents |
 |---|---|
 | [`docs/modbus-protocol-ceza-ph2.en.md`](docs/modbus-protocol-ceza-ph2.en.md) | Protocol compendium: supported Modbus functions, complete coil/register map, controls, telemetry, operating modes, alarms and safety rules |
-| [`esphome/solzaima-salamandra.yaml`](esphome/solzaima-salamandra.yaml) | Complete ESPHome configuration (ESP8266 / Wemos D1 Mini) |
+| [`esphome/solzaima-salamandra.en.yaml`](esphome/solzaima-salamandra.en.yaml) | Complete ESPHome configuration in English (ESP8266 / Wemos D1 Mini); Portuguese version in [`esphome/solzaima-salamandra.yaml`](esphome/solzaima-salamandra.yaml) |
 | [`esphome/secrets.example.yaml`](esphome/secrets.example.yaml) | Template for the required secrets (copy to `secrets.yaml`, never publish the real one) |
 | [`hardware/README.en.md`](hardware/README.en.md) | Custom board, DB9 pinout, wiring diagram and photos |
 
@@ -46,8 +46,8 @@ Details, scales and validated values in the
   | Mode | `climate` entity | Temperature sensor | Who decides |
   |---|---|---|---|
   | **Manual** | — (no thermostat) | — | The user: on/off, PL1–PL5 power and fan directly |
-  | **Salamandra (Auto)** | `Termostato Salamandra (Auto)` (template) | The stove's own PTC probe | The Ceza board (native Auto/ECO mode, stove setpoint, Comfort/ECO presets) |
-  | **Sensor HA** | `Termostato Casa (Sensor HA)` (thermostat) | External thermometer provided by Home Assistant | ESPHome, running the stove in Manual: ±0.5 °C hysteresis, Comfort preset drops to PL1 at target, Eco preset turns off (with a 15 min re-ignition lockout) |
+  | **Stove (Auto)** | `Stove Thermostat (Auto)` (template) | The stove's own PTC probe | The Ceza board (native Auto/ECO mode, stove setpoint, Comfort/ECO presets) |
+  | **HA Sensor** | `Home Thermostat (HA Sensor)` (thermostat) | External thermometer provided by Home Assistant | ESPHome, running the stove in Manual: ±0.5 °C hysteresis, Comfort preset drops to PL1 at target, Eco preset turns off (with a 15 min re-ignition lockout) |
 - Telemetry: flue gas and room temperature, state/sub-state as text,
   active power, extractor (target and actual), fan, auger times and rate,
   board flags and counters
@@ -57,13 +57,13 @@ Details, scales and validated values in the
 
 1. Copy `esphome/secrets.example.yaml` to `esphome/secrets.yaml` and fill in
    your values (Wi-Fi, API key, fallback AP password).
-2. In `solzaima-salamandra.yaml`, replace the `entity_id` of the
+2. In `solzaima-salamandra.en.yaml`, replace the `entity_id` of the
    `temp_externa_ha` sensor with your Home Assistant temperature sensor
-   (only used in **Sensor HA** mode).
+   (only used in **HA Sensor** mode).
 3. Check the UART pins for your board: the configuration uses a software UART
    on **GPIO12 (TX, D6)** and **GPIO14 (RX, D5)**, leaving UART0 free for logs.
 4. Compile and install with ESPHome (Home Assistant dashboard or CLI:
-   `esphome run esphome/solzaima-salamandra.yaml`).
+   `esphome run esphome/solzaima-salamandra.en.yaml`).
 5. Add the device in Home Assistant through the ESPHome integration.
 
 ## Safety warnings
@@ -79,11 +79,6 @@ Details, scales and validated values in the
   your own risk; the board and the stove keep their own protections and
   alarms, which must not be bypassed.
 
-## To do
-
-- [ ] Confirm the DB9 pinout with a multimeter (9 = 18 V, 5 = GND, 3 → D5, 2 → D6)
-- [ ] Confirm the function of coil `1`
-- [ ] Map the active alarm code register
 
 ## Licence
 
