@@ -97,7 +97,7 @@ O varrimento integral de páginas em `MB03` (`0x0000..0xFF00`, passo `0x0100`) c
 | `15` | `0x000F` | `U_WORD` | `val * 1` °C | **Temperatura de Fumos** | Ex.: `89`–`100` °C em PL1; alarme `A04` $> 230$ °C |
 | `16` | `0x0010` | `U_WORD` | `val * 0.5` °C | **Temperatura Ambiente (Sonda PTC)** | `39` = 19,5 °C; `114` = 57,0 °C; `19` = 9,5 °C (gelo / provável mínimo interno) |
 | `17` | `0x0011` | `S_WORD` | — | **Sonda auxiliar não instalada** | Lido a `0xFFE2` (`-30` em `int16`), não usada na *First 8 kW* |
-| `18` | `0x0012` | `U_WORD` | Enum | **Sub-estado** | `0` = Repouso, `9` = Extinção, `16` = PL1, `17` = PL2 |
+| `18` | `0x0012` | `U_WORD` | Enum | **Sub-estado** | `0` = Repouso, `9` = Extinção, `16` = PL1, `17` = PL2, `18` = PL3, `19` = PL4, `20` = PL5 *(PL3–PL5 por progressão a partir de PL1/PL2 confirmados; redundante com a potência ativa no Reg 46)* |
 | `19` | `0x0013` | `U_WORD` | Enum | **Estado Principal** | `1` = Standby, `2` = Acendimento, `3` = Trabalho, `4` = Extinção |
 | `23` | `0x0017` | `U_WORD` | Bitfield | **Flags / Ícones Ativos** | **Bit 2 (`0x0004`) = `tErA` ativo** (ícone termómetro); também reflete pedido de mudança de patamar (`0x0011 -> 0x0211`) |
 | `26` | `0x001A` | `U_WORD` | `val * 0.1` s | **Sem-fim ON** | `0` em extinção; `14` (1,4 s) em PL1; `19` (1,9 s) em PL2 |

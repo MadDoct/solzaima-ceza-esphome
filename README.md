@@ -80,7 +80,6 @@ Detalhes, escalas e valores validados no
 - [ ] Pinout confirmado da porta DB9 e esquema/fotos da placa personalizada
 - [ ] Confirmar a função do coil `1`
 - [ ] Mapear o registo do código de alarme ativo
-- [ ] Registos de sub-estado adicionais (PL3–PL5, acendimento…)
 
 ## Licença
 

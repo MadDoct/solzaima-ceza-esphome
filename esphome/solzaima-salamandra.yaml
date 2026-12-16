@@ -602,6 +602,9 @@ sensor:
                 case 9: return "Extinção";
                 case 16: return "PL1";
                 case 17: return "PL2";
+                case 18: return "PL3"; // progressão inferida (PL1=16, PL2=17 confirmados)
+                case 19: return "PL4";
+                case 20: return "PL5";
                 default: return "Código " + to_string((int)x);
               }
 
