@@ -40,13 +40,14 @@ Detalhes, escalas e valores validados no
 
 ## Funcionalidades ESPHome
 
-- Três modos de operação selecionáveis:
-  1. **Manual** — controlo direto de ligar/desligar, potência (PL1–PL5) e ventoinha
-  2. **Salamandra (Auto)** — termostato nativo da placa (sonda PTC, setpoint
-     da salamandra, presets Comfort/ECO)
-  3. **Sensor HA** — termostato baseado num sensor de temperatura do Home
-     Assistant, com histerese de ±0,5 °C, presets Comfort (reduz para PL1)
-     e Eco (desliga, com bloqueio de reacendimento de 15 min)
+- Três modos de operação selecionáveis, com **duas entidades `climate`**
+  distintas mais o modo manual:
+
+  | Modo | Entidade `climate` | Sensor de temperatura | Quem decide |
+  |---|---|---|---|
+  | **Manual** | — (sem termostato) | — | Utilizador: ligar/desligar, potência PL1–PL5 e ventoinha diretamente |
+  | **Salamandra (Auto)** | `Termostato Salamandra (Auto)` (template) | Sonda PTC da própria salamandra | A placa Ceza (modo Auto/ECO nativo, setpoint da salamandra, presets Comfort/ECO) |
+  | **Sensor HA** | `Termostato Casa (Sensor HA)` (thermostat) | Termómetro externo fornecido pelo Home Assistant | O ESPHome, operando a salamandra em Manual: histerese de ±0,5 °C, preset Comfort reduz para PL1 ao atingir o alvo, preset Eco desliga (com bloqueio de reacendimento de 15 min) |
 - Telemetria: temperatura de fumos e ambiente, estado/sub-estado em texto,
   potência ativa, extrator (alvo e real), ventoinha, tempos e taxa do sem-fim,
   flags da placa e contadores

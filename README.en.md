@@ -40,13 +40,14 @@ Details, scales and validated values in the
 
 ## ESPHome features
 
-- Three selectable operating modes:
-  1. **Manual** — direct control of on/off, power (PL1–PL5) and fan
-  2. **Salamandra (Auto)** — the board's native thermostat (PTC probe, stove
-     setpoint, Comfort/ECO presets)
-  3. **Sensor HA** — thermostat based on a Home Assistant temperature sensor,
-     with ±0.5 °C hysteresis, Comfort preset (drops to PL1) and Eco preset
-     (turns off, with a 15 min re-ignition lockout)
+- Three selectable operating modes, with **two distinct `climate` entities**
+  plus manual mode:
+
+  | Mode | `climate` entity | Temperature sensor | Who decides |
+  |---|---|---|---|
+  | **Manual** | — (no thermostat) | — | The user: on/off, PL1–PL5 power and fan directly |
+  | **Salamandra (Auto)** | `Termostato Salamandra (Auto)` (template) | The stove's own PTC probe | The Ceza board (native Auto/ECO mode, stove setpoint, Comfort/ECO presets) |
+  | **Sensor HA** | `Termostato Casa (Sensor HA)` (thermostat) | External thermometer provided by Home Assistant | ESPHome, running the stove in Manual: ±0.5 °C hysteresis, Comfort preset drops to PL1 at target, Eco preset turns off (with a 15 min re-ignition lockout) |
 - Telemetry: flue gas and room temperature, state/sub-state as text,
   active power, extractor (target and actual), fan, auger times and rate,
   board flags and counters
