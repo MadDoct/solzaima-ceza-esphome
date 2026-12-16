@@ -8,7 +8,7 @@ personalizada com **ESP8266** ligada à porta **DB9** traseira da salamandra
 e a correr **ESPHome**.
 
 > **Estado:** protocolo e configuração validados numa First 8 kW com placa
-> Ceza Ph2. O pinout da DB9 está documentado mas ainda por confirmar com
+> Ceza Ph2. O pinout da DB9 - confirmar com
 > multímetro — ver [`hardware/`](hardware/README.md).
 > A porta é **TTL de 5 V** (não é RS-232, apesar do conector DB9): pinos
 > 2/3/5 como numa DB9 série clássica e **18 V no pino 9** — confirmar com
