@@ -1,0 +1,15 @@
+# Segredos do ESPHome — nunca publicar
+secrets.yaml
+**/secrets.yaml
+
+# Build do ESPHome / PlatformIO
+.esphome/
+.pio/
+*.bin
+*.elf
+
+# Sistema operativo / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
