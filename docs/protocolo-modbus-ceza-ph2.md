@@ -16,7 +16,7 @@ Documentação de referência obtida por engenharia reversa, análise do manual 
 | **Slave ID** | `1` (`0x01`) |
 | **Configuração Série** | `19200` baud, `8N1` (8 data bits, sem paridade, 1 stop bit) |
 | **Interface Hardware** | Wemos D1 Mini (`d1_mini` / ESP8266) via **Software UART**: `TX = GPIO12 (D6)`, `RX = GPIO14 (D5)`, `rx_buffer_size: 256` |
-| **Porta USB / Logger** | UART0 livre para `logger:` (não conflituosa com o barramento Modbus) |
+| **Porta USB / Logger** | UART0 livre para `logger:` (sem conflito com o barramento Modbus) |
 | **LED de Estado** | LED integrado em `GPIO2 (D4)` com `inverted: true` (`status_led`) |
 
 ---
