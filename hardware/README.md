@@ -6,8 +6,11 @@ A ligação à salamandra é feita por uma placa personalizada com um **ESP8266*
 
 ## A porta DB9 da salamandra
 
-- O conector é fisicamente uma **DB9**, mas é apenas o formato que deu jeito
-  ao fabricante: **o pinout não é standard** (não segue a norma RS-232).
+- O conector é fisicamente uma **DB9**. Os pinos de sinal **2 (RX), 3 (TX)
+  e 5 (GND) coincidem com os pinos série clássicos** de uma DB9; o fabricante
+  reaproveitou o **pino 9** (normalmente Ring Indicator) para fornecer
+  **18 V**. O que não é RS-232 são os níveis: TTL de 5 V (ver abaixo).
+  **Confirma o pinout com multímetro antes de ligar** (ver aviso na tabela).
 - Os sinais são **TTL de 5 V** — **não é RS-232**, por isso não é preciso
   (nem se deve usar) um conversor de nível RS-232 tipo MAX3232.
 - **Não há adaptação de nível 5 V ↔ 3,3 V**: a ligação é direta, porque os
@@ -27,6 +30,8 @@ A ligação à salamandra é feita por uma placa personalizada com um **ESP8266*
 > Antes de replicar, confirma sobretudo os **18 V no pino 9** em relação
 > ao GND (pino 5): ligar 18 V a um pino de sinal pode danificar o ESP8266
 > e/ou a placa da salamandra.
+
+![Ficha DB9 macho — pinout](images/db9-macho-pinout.png)
 
 ![Esquema de ligação](images/esquema-ligacao.png)
 
