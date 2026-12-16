@@ -1,5 +1,7 @@
 # Hardware — placa personalizada ESP8266 + porta DB9
 
+**Português** · [English](README.en.md)
+
 A ligação à salamandra é feita por uma placa personalizada com um **ESP8266**
 (Wemos D1 Mini, `board: d1_mini` na configuração ESPHome), ligada à porta
 **DB9 na parte de trás** da salamandra (placa Ceza Ph2).

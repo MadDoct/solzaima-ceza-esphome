@@ -1,5 +1,7 @@
 # Compêndio Modbus RTU — Salamandra Solzaima / Red Pod First 8 kW (Placa Ceza Ph2)
 
+**Português** · [English](modbus-protocol-ceza-ph2.en.md)
+
 Documentação de referência obtida por engenharia reversa, análise do manual técnico (*Mod.674-G*) e validação prática na placa **Ceza Ph2** para integração em Home Assistant via **ESPHome**.
 
 ---

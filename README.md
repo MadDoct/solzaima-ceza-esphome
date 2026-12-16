@@ -1,5 +1,7 @@
 # Salamandra Solzaima / Ceza Ph2 — ESPHome via Modbus RTU
 
+**Português** · [English](README.en.md)
+
 Integração local de uma salamandra a pellets **Solzaima / Red Pod First 8 kW**
 (placa eletrónica **Ceza Ph2**) no Home Assistant, através de uma placa
 personalizada com **ESP8266** ligada à porta **DB9** traseira da salamandra
@@ -19,7 +21,7 @@ e a correr **ESPHome**.
 | [`docs/protocolo-modbus-ceza-ph2.md`](docs/protocolo-modbus-ceza-ph2.md) | Compêndio do protocolo: funções Modbus suportadas, mapa completo de coils/registos, controlos, telemetria, modos de funcionamento, alarmes e regras de segurança |
 | [`esphome/solzaima-salamandra.yaml`](esphome/solzaima-salamandra.yaml) | Configuração ESPHome completa (ESP8266 / Wemos D1 Mini) |
 | [`esphome/secrets.example.yaml`](esphome/secrets.example.yaml) | Modelo dos segredos necessários (copiar para `secrets.yaml`, nunca publicar o real) |
-| [`hardware/README.md`](hardware/README.md) | Placa personalizada e ligação DB9 — por documentar |
+| [`hardware/README.md`](hardware/README.md) | Placa personalizada, pinout DB9, esquema e fotografias |
 
 ## Resumo do protocolo
 
