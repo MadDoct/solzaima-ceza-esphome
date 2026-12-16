@@ -14,6 +14,22 @@ A ligação à salamandra é feita por uma placa personalizada com um **ESP8266*
   pinos do ESP8266 toleram os 5 V TTL da salamandra (validado em
   funcionamento contínuo nesta instalação).
 
+### Pinout (ficha DB9 macho na placa personalizada)
+
+| Pino DB9 | Sinal | Liga a |
+|---:|---|---|
+| **9** | **18 V** (alimentação) | Entrada do conversor DC-DC (→ 5 V) |
+| **5** | GND | GND comum |
+| **3** | TX da salamandra (TTL 5 V) | **D5 / GPIO14** (RX do ESP) |
+| **2** | RX da salamandra (TTL 5 V) | **D6 / GPIO12** (TX do ESP) |
+
+> ⚠️ Pinout **quase certo, mas ainda por confirmar com multímetro**.
+> Antes de replicar, confirma sobretudo os **18 V no pino 9** em relação
+> ao GND (pino 5): ligar 18 V a um pino de sinal pode danificar o ESP8266
+> e/ou a placa da salamandra.
+
+![Esquema de ligação](images/esquema-ligacao.png)
+
 ## Porque é que o Modbus usa software UART (D5/D6)
 
 No Wemos D1 Mini, o TX da UART0 por hardware está ligado ao conversor
@@ -46,6 +62,6 @@ externa nem de USB para funcionar.
 
 Ainda falta registar aqui, a partir da placa real:
 
-- [ ] Pinout da DB9 da salamandra (quais os pinos de TX, RX, GND e dos 18 V)
+- [ ] Confirmar o pinout da DB9 com multímetro (9 = 18 V, 5 = GND, 3 → D5, 2 → D6)
 - [ ] Esquema da placa personalizada (ligações do conversor DC-DC e proteções)
 - [ ] Ficheiros da PCB (KiCad/Gerber), se forem para publicar
