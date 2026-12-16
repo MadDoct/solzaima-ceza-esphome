@@ -8,9 +8,8 @@ e a correr **ESPHome**.
 > **Estado:** protocolo e configuração validados numa First 8 kW com placa
 > Ceza Ph2. A documentação do hardware (pinout da DB9 e esquema da placa
 > personalizada) ainda está por completar — ver [`hardware/`](hardware/README.md).
-> Não ligues um ESP8266 diretamente a uma porta série sem confirmares primeiro
-> os níveis de tensão e o pinout: uma porta RS-232 usa tensões que podem
-> danificar o ESP8266.
+> A porta é **TTL de 5 V** (não é RS-232, apesar do conector DB9) e o pinout
+> não é standard.
 
 ## O que está aqui
 
